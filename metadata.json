@@ -1,0 +1,6 @@
+{
+  "name": "OmniSupport SDK Platform",
+  "description": "Production-grade support chat API platform, ticket manager, routing engine, and interactive widget SDK simulator built on Room database and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
